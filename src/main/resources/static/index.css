@@ -3,3 +3,31 @@
 main {
     user-select: none;
 }
+
+.footer {
+    position: fixed;
+    bottom: 1.25rem;
+    left: 50%;
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    transform: translateX(-50%);
+    font-size: 1rem;
+}
+
+.footer a {
+    display: inline-flex;
+    color: var(--color-primary);
+}
+
+.github-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    fill: currentColor;
+    transition: opacity 150ms ease;
+}
+
+.footer a:hover .github-icon,
+.footer a:focus-visible .github-icon {
+    opacity: 0.7;
+}
