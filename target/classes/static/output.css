@@ -1,0 +1,89 @@
+@import url('https://googleapis.com');
+@import url('common.css');
+
+body {
+    perspective: 800px;
+}
+
+body > .cube-container {
+    width: 180px;
+    height: 530px;
+    transform-style: preserve-3d;
+}
+
+.cube-container {
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+}
+
+.cube-container.is-dragging {
+    cursor: grabbing;
+}
+
+.output-controls {
+    margin-top: 50px;
+}
+
+#solutionStatus:empty {
+    display: none;
+}
+
+.cube {
+    position: absolute;
+    left: 40px;
+    width: 100px;
+    height: 100px;
+}
+
+#cube1 {
+    bottom: 390px;
+    z-index: 4;
+}
+
+#cube2 {
+    bottom: 260px;
+    z-index: 3;
+}
+
+#cube3 {
+    bottom: 130px;
+    z-index: 2;
+}
+
+#cube4 {
+    bottom: 0px;
+    z-index: 1;
+}
+
+.front {
+    transform: rotateY(0deg) translateZ(50px);
+}
+
+.back {
+    transform: rotateY(180deg) translateZ(50px);
+}
+
+.right {
+    transform: rotateY(90deg) translateZ(50px);
+}
+
+.left {
+    transform: rotateY(-90deg) translateZ(50px);
+}
+
+.top {
+    transform: rotateX(90deg) translateZ(50px);
+}
+
+.bottom {
+    transform: rotateX(-90deg) translateZ(50px);
+}
+
+.face {
+    width: 100px;
+    height: 100px;
+    background-color: #444;
+    backface-visibility: hidden;
+}
+

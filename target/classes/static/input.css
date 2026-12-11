@@ -1,0 +1,63 @@
+@import url('https://googleapis.com');
+@import url('common.css');
+main { 
+    box-sizing: border-box;
+    user-select: none;
+}
+
+.title {
+    margin-bottom: 75px;
+    text-align: center;
+    color: var(--color-primary);
+}
+
+.scene {
+    width: 200px;
+    height: 200px;
+    perspective: 800px;
+    cursor: grab;
+    touch-action: none;
+}
+
+.scene:active {
+    cursor: grabbing;
+}
+
+.all-cubes { 
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 150px;
+}
+
+.cube-container {
+    display: block;
+}
+
+.front {
+    transform: rotateY(0deg) translateZ(100px);
+}
+
+.back {
+    transform: rotateY(180deg) translateZ(100px);
+}
+
+.right {
+    transform: rotateY(90deg) translateZ(100px);
+}
+
+.left {
+    transform: rotateY(-90deg) translateZ(100px);
+}
+
+.top {
+    transform: rotateX(90deg) translateZ(100px);
+}
+
+.bottom {
+    transform: rotateX(-90deg) translateZ(100px);
+}
+
+.btn-container{
+    margin-top: 150px;
+}

@@ -1,0 +1,5 @@
+@import url('https://googleapis.com');
+@import url('common.css');
+main {
+    user-select: none;
+}
